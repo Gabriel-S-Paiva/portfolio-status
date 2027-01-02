@@ -1,0 +1,1 @@
+{"generatedAt": 1798896128, "host": {"load1": 0.3, "mem_used_pct": 46, "uptime_s": 1002335}, "services": [{"name": "portfolio", "state": "up", "uptime": "3 months"}, {"name": "gateway", "state": "up", "uptime": "3 months"}, {"name": "cloud \u00b7 proxy", "state": "up", "uptime": "3 months"}, {"name": "cloud \u00b7 api", "state": "up", "uptime": "3 months"}]}
